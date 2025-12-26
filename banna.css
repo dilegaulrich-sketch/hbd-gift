@@ -1,0 +1,70 @@
+body {
+    text-align: center;
+    color: #FFFFFF;
+    font-family: "Happy Monkey", system-ui;
+    text-shadow: 0 0 1px black;
+    background: linear-gradient(#A2D2FF, pink);
+}
+
+#image {
+    border-radius: 50%;
+    border: 5px solid #EFB0C9;
+    width: 250px;
+}
+#age {
+    background: #EFB0C9;
+    padding: 6px 6px;
+    border-radius: 6px;
+    margin-bottom: -8px;
+
+}
+#date {
+    background: #EFB0C9;
+    padding: 6px 4px;
+    border-radius: 6px;
+
+}
+#header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.gift {
+    width: 400px;
+    height: 400px;
+    border: 4px solid white;
+    border-radius: 10px;
+    background-image: url(gift.jpg);
+    background-size: cover;
+    margin-left: auto;
+    margin-right: auto;
+}
+.gift_section {
+    margin-top: 50px;
+}
+.hbd{
+    margin-bottom: 0px;
+}
+.hover {
+    margin-top: 10px;
+}
+#fgift:hover {
+    background-image: url(giphyk.gif);
+    background-size: cover;
+}
+#sgift:hover {
+    background-image: url(giphy3.gif);
+    background-size: cover;
+}
+.foot {
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+.foot_h3 {
+    margin-bottom: 0px;
+}
+.foot_a {
+    margin-top: 0px;
+    font-style: italic;
+    color: white;
+}
